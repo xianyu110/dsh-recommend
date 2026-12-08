@@ -6,25 +6,25 @@
     "quality": 0.2,
     "ecosystem": 0.15
   },
-  "generatedAt": "2026-12-07T15:54:56.253Z",
-  "rawFetchedAt": "2026-12-07T15:46:53.910Z",
+  "generatedAt": "2026-12-08T05:28:03.906Z",
+  "rawFetchedAt": "2026-12-08T05:20:11.421Z",
   "counts": {
-    "topicRepos": 9062,
-    "excluded": 567,
-    "ranked": 8495
+    "topicRepos": 8939,
+    "excluded": 551,
+    "ranked": 8388
   },
   "signals": {
     "hubCatalog": {
-      "fetchedAt": "2026-12-07T15:46:51.060Z",
+      "fetchedAt": "2026-12-08T05:20:09.536Z",
       "entries": 271,
       "categories": 9,
       "error": null
     },
     "awesome": {
-      "hitRepos": 14919
+      "hitRepos": 14984
     },
     "deepScan": {
-      "at": "2026-12-07T15:54:56.099Z",
+      "at": "2026-12-08T05:28:03.783Z",
       "top": 200,
       "scanned": 200,
       "verified": 172,
@@ -36,7 +36,7 @@
       "verified": 172,
       "unverified": 28,
       "error": 0,
-      "skipped": 8862
+      "skipped": 8739
     }
   },
   "formula": {
