@@ -1,471 +1,471 @@
 {
-  "generatedAt": "2026-12-09T05:13:00.486Z",
+  "generatedAt": "2026-12-09T21:33:34.682Z",
   "scoringVersion": 2,
   "entries": {
-    "volcengine/OpenViking": {
-      "file": "volcengine__OpenViking.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 1
-    },
-    "dsh-tauri/deepseek-harness-desktop": {
-      "file": "dsh-tauri__deepseek-harness-desktop.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 2
-    },
-    "sixtysevenlf/dsh-blender-plugin": {
-      "file": "sixtysevenlf__dsh-blender-plugin.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 3
-    },
-    "flizzywine/dsh-tavern": {
-      "file": "flizzywine__dsh-tavern.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 4
-    },
-    "Ebony-Vinyl/dsh-our-free-model": {
-      "file": "Ebony-Vinyl__dsh-our-free-model.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 5
-    },
-    "anywhere-labs/dsh-desktop": {
-      "file": "anywhere-labs__dsh-desktop.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 6
-    },
     "superdesigndev/treg": {
       "file": "superdesigndev__treg.json",
       "message": "1.00",
       "color": "f5c518",
-      "rank": 7
+      "rank": 1
     },
     "ccch1mneyyy/dsh-TUI": {
       "file": "ccch1mneyyy__dsh-TUI.json",
       "message": "1.00",
       "color": "f5c518",
-      "rank": 8
+      "rank": 2
     },
     "QingYunA/answer-me-with-html": {
       "file": "QingYunA__answer-me-with-html.json",
       "message": "1.00",
       "color": "f5c518",
-      "rank": 9
-    },
-    "iflytek/skillhub": {
-      "file": "iflytek__skillhub.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 10
-    },
-    "NanmiCoder/dsh-agent-teams": {
-      "file": "NanmiCoder__dsh-agent-teams.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 11
-    },
-    "AdamPlatin123/dsh-plugin-radar": {
-      "file": "AdamPlatin123__dsh-plugin-radar.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 12
-    },
-    "dataelement/dsh-desktop": {
-      "file": "dataelement__dsh-desktop.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 13
-    },
-    "PC2005-cloud/dsh-pet": {
-      "file": "PC2005-cloud__dsh-pet.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 14
-    },
-    "bowenliang123/dsh-context": {
-      "file": "bowenliang123__dsh-context.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 15
-    },
-    "GanyuanRan/Aegis": {
-      "file": "GanyuanRan__Aegis.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 16
-    },
-    "ysr666/dsh-vision-router": {
-      "file": "ysr666__dsh-vision-router.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 17
-    },
-    "saya-ch/dsh-mobile": {
-      "file": "saya-ch__dsh-mobile.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 18
-    },
-    "tt-a1i/archify": {
-      "file": "tt-a1i__archify.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 19
-    },
-    "elysia395/dsh-wallpaper-engine": {
-      "file": "elysia395__dsh-wallpaper-engine.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 20
-    },
-    "strukto-ai/mirage": {
-      "file": "strukto-ai__mirage.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 21
-    },
-    "vshulcz/deja-vu": {
-      "file": "vshulcz__deja-vu.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 22
-    },
-    "dsh-market/dsh-market": {
-      "file": "dsh-market__dsh-market.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 23
-    },
-    "omdsh-dev/dsh-mnemon": {
-      "file": "omdsh-dev__dsh-mnemon.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 24
-    },
-    "Yu-tao-Li/dsh-computer-use-win": {
-      "file": "Yu-tao-Li__dsh-computer-use-win.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 25
-    },
-    "dingminhua/dsh-connect-workbuddy": {
-      "file": "dingminhua__dsh-connect-workbuddy.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 26
-    },
-    "liguobao/ds-harness-remote": {
-      "file": "liguobao__ds-harness-remote.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 27
-    },
-    "zhu1090093659/dsh-web": {
-      "file": "zhu1090093659__dsh-web.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 28
-    },
-    "DDDMUC/dsh-free-search": {
-      "file": "DDDMUC__dsh-free-search.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 29
-    },
-    "liustack/modlens": {
-      "file": "liustack__modlens.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 30
-    },
-    "omdsh-dev/dsh-genui": {
-      "file": "omdsh-dev__dsh-genui.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 31
-    },
-    "zhoushoujianwork/easyeda-agent": {
-      "file": "zhoushoujianwork__easyeda-agent.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 32
-    },
-    "xmanrui/dsh-im": {
-      "file": "xmanrui__dsh-im.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 33
-    },
-    "shanliuling/dsh-image-gen": {
-      "file": "shanliuling__dsh-image-gen.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 34
-    },
-    "Q00/ouroboros": {
-      "file": "Q00__ouroboros.json",
-      "message": "1.00",
-      "color": "f5c518",
-      "rank": 35
+      "rank": 3
     },
     "omdsh-dev/DSH-better-sidebar": {
       "file": "omdsh-dev__DSH-better-sidebar.json",
       "message": "1.00",
       "color": "f5c518",
+      "rank": 4
+    },
+    "strukto-ai/mirage": {
+      "file": "strukto-ai__mirage.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 5
+    },
+    "vshulcz/deja-vu": {
+      "file": "vshulcz__deja-vu.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 6
+    },
+    "flizzywine/dsh-tavern": {
+      "file": "flizzywine__dsh-tavern.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 7
+    },
+    "dsh-market/dsh-market": {
+      "file": "dsh-market__dsh-market.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 8
+    },
+    "omdsh-dev/dsh-mnemon": {
+      "file": "omdsh-dev__dsh-mnemon.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 9
+    },
+    "volcengine/OpenViking": {
+      "file": "volcengine__OpenViking.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 10
+    },
+    "anywhere-labs/dsh-desktop": {
+      "file": "anywhere-labs__dsh-desktop.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 11
+    },
+    "bowenliang123/dsh-context": {
+      "file": "bowenliang123__dsh-context.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 12
+    },
+    "liguobao/ds-harness-remote": {
+      "file": "liguobao__ds-harness-remote.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 13
+    },
+    "tt-a1i/archify": {
+      "file": "tt-a1i__archify.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 14
+    },
+    "dataelement/dsh-desktop": {
+      "file": "dataelement__dsh-desktop.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 15
+    },
+    "zhoushoujianwork/easyeda-agent": {
+      "file": "zhoushoujianwork__easyeda-agent.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 16
+    },
+    "elysia395/dsh-wallpaper-engine": {
+      "file": "elysia395__dsh-wallpaper-engine.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 17
+    },
+    "DDDMUC/dsh-free-search": {
+      "file": "DDDMUC__dsh-free-search.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 18
+    },
+    "Alice-Marx/dsh-model-router": {
+      "file": "Alice-Marx__dsh-model-router.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 19
+    },
+    "Ebony-Vinyl/dsh-our-free-model": {
+      "file": "Ebony-Vinyl__dsh-our-free-model.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 20
+    },
+    "dingminhua/dsh-connect-workbuddy": {
+      "file": "dingminhua__dsh-connect-workbuddy.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 21
+    },
+    "iflytek/skillhub": {
+      "file": "iflytek__skillhub.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 22
+    },
+    "NanmiCoder/dsh-agent-teams": {
+      "file": "NanmiCoder__dsh-agent-teams.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 23
+    },
+    "dsh-tauri/deepseek-harness-desktop": {
+      "file": "dsh-tauri__deepseek-harness-desktop.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 24
+    },
+    "GanyuanRan/Aegis": {
+      "file": "GanyuanRan__Aegis.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 25
+    },
+    "sixtysevenlf/dsh-blender-plugin": {
+      "file": "sixtysevenlf__dsh-blender-plugin.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 26
+    },
+    "AdamPlatin123/dsh-plugin-radar": {
+      "file": "AdamPlatin123__dsh-plugin-radar.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 27
+    },
+    "PC2005-cloud/dsh-pet": {
+      "file": "PC2005-cloud__dsh-pet.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 28
+    },
+    "saya-ch/dsh-mobile": {
+      "file": "saya-ch__dsh-mobile.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 29
+    },
+    "ysr666/dsh-vision-router": {
+      "file": "ysr666__dsh-vision-router.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 30
+    },
+    "Yu-tao-Li/dsh-computer-use-win": {
+      "file": "Yu-tao-Li__dsh-computer-use-win.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 31
+    },
+    "zhu1090093659/dsh-web": {
+      "file": "zhu1090093659__dsh-web.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 32
+    },
+    "omdsh-dev/dsh-genui": {
+      "file": "omdsh-dev__dsh-genui.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 33
+    },
+    "liustack/modlens": {
+      "file": "liustack__modlens.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 34
+    },
+    "xmanrui/dsh-im": {
+      "file": "xmanrui__dsh-im.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 35
+    },
+    "shanliuling/dsh-image-gen": {
+      "file": "shanliuling__dsh-image-gen.json",
+      "message": "1.00",
+      "color": "f5c518",
       "rank": 36
+    },
+    "Q00/ouroboros": {
+      "file": "Q00__ouroboros.json",
+      "message": "1.00",
+      "color": "f5c518",
+      "rank": 37
     },
     "helloHub1212/dsh-windows-mcp": {
       "file": "helloHub1212__dsh-windows-mcp.json",
       "message": "1.00",
       "color": "f5c518",
-      "rank": 37
+      "rank": 38
     },
     "Tencent/BrowserSkill": {
       "file": "Tencent__BrowserSkill.json",
       "message": "1.00",
       "color": "f5c518",
-      "rank": 38
-    },
-    "shaobeichen/dsh-pocket": {
-      "file": "shaobeichen__dsh-pocket.json",
-      "message": "0.99",
-      "color": "f5c518",
       "rank": 39
-    },
-    "Alice-Marx/dsh-model-router": {
-      "file": "Alice-Marx__dsh-model-router.json",
-      "message": "0.99",
-      "color": "f5c518",
-      "rank": 40
-    },
-    "OpenPetsHQ/openpets": {
-      "file": "OpenPetsHQ__openpets.json",
-      "message": "0.99",
-      "color": "f5c518",
-      "rank": 41
-    },
-    "T-Auto/dsh-ops": {
-      "file": "T-Auto__dsh-ops.json",
-      "message": "0.99",
-      "color": "f5c518",
-      "rank": 42
-    },
-    "WNLUO/dsh-mobile-plugin": {
-      "file": "WNLUO__dsh-mobile-plugin.json",
-      "message": "0.99",
-      "color": "f5c518",
-      "rank": 43
-    },
-    "ningbainb/deepseek-harness-desktop": {
-      "file": "ningbainb__deepseek-harness-desktop.json",
-      "message": "0.99",
-      "color": "f5c518",
-      "rank": 44
-    },
-    "chenxiachan/thoughtdag": {
-      "file": "chenxiachan__thoughtdag.json",
-      "message": "0.99",
-      "color": "f5c518",
-      "rank": 45
-    },
-    "aureth-labs/dsh-aurabot-qq": {
-      "file": "aureth-labs__dsh-aurabot-qq.json",
-      "message": "0.99",
-      "color": "f5c518",
-      "rank": 46
-    },
-    "Han-1413141/dsh-cost-meter": {
-      "file": "Han-1413141__dsh-cost-meter.json",
-      "message": "0.99",
-      "color": "f5c518",
-      "rank": 47
-    },
-    "SAOS-3624/dsh-see-now": {
-      "file": "SAOS-3624__dsh-see-now.json",
-      "message": "0.99",
-      "color": "f5c518",
-      "rank": 48
-    },
-    "Nwflower/dsh-claude-style": {
-      "file": "Nwflower__dsh-claude-style.json",
-      "message": "0.99",
-      "color": "f5c518",
-      "rank": 49
-    },
-    "dream-num/dsh-univer-office": {
-      "file": "dream-num__dsh-univer-office.json",
-      "message": "0.99",
-      "color": "f5c518",
-      "rank": 50
     },
     "Clarklevis1995/dsh-mobile": {
       "file": "Clarklevis1995__dsh-mobile.json",
       "message": "0.99",
       "color": "f5c518",
+      "rank": 40
+    },
+    "shaobeichen/dsh-pocket": {
+      "file": "shaobeichen__dsh-pocket.json",
+      "message": "0.99",
+      "color": "f5c518",
+      "rank": 41
+    },
+    "WNLUO/dsh-mobile-plugin": {
+      "file": "WNLUO__dsh-mobile-plugin.json",
+      "message": "0.99",
+      "color": "f5c518",
+      "rank": 42
+    },
+    "OpenPetsHQ/openpets": {
+      "file": "OpenPetsHQ__openpets.json",
+      "message": "0.99",
+      "color": "f5c518",
+      "rank": 43
+    },
+    "T-Auto/dsh-ops": {
+      "file": "T-Auto__dsh-ops.json",
+      "message": "0.99",
+      "color": "f5c518",
+      "rank": 44
+    },
+    "Nwflower/dsh-claude-style": {
+      "file": "Nwflower__dsh-claude-style.json",
+      "message": "0.99",
+      "color": "f5c518",
+      "rank": 45
+    },
+    "chenxiachan/thoughtdag": {
+      "file": "chenxiachan__thoughtdag.json",
+      "message": "0.99",
+      "color": "f5c518",
+      "rank": 46
+    },
+    "ningbainb/deepseek-harness-desktop": {
+      "file": "ningbainb__deepseek-harness-desktop.json",
+      "message": "0.99",
+      "color": "f5c518",
+      "rank": 47
+    },
+    "aureth-labs/dsh-aurabot-qq": {
+      "file": "aureth-labs__dsh-aurabot-qq.json",
+      "message": "0.99",
+      "color": "f5c518",
+      "rank": 48
+    },
+    "Han-1413141/dsh-cost-meter": {
+      "file": "Han-1413141__dsh-cost-meter.json",
+      "message": "0.99",
+      "color": "f5c518",
+      "rank": 49
+    },
+    "SAOS-3624/dsh-see-now": {
+      "file": "SAOS-3624__dsh-see-now.json",
+      "message": "0.99",
+      "color": "f5c518",
+      "rank": 50
+    },
+    "dream-num/dsh-univer-office": {
+      "file": "dream-num__dsh-univer-office.json",
+      "message": "0.99",
+      "color": "f5c518",
       "rank": 51
-    },
-    "Small-tailqwq/dsh-deep-whale": {
-      "file": "Small-tailqwq__dsh-deep-whale.json",
-      "message": "0.98",
-      "color": "f5c518",
-      "rank": 52
-    },
-    "c1overzz/dsh-bili-scroll": {
-      "file": "c1overzz__dsh-bili-scroll.json",
-      "message": "0.98",
-      "color": "f5c518",
-      "rank": 53
     },
     "anysearch-team/anysearch-dsh": {
       "file": "anysearch-team__anysearch-dsh.json",
       "message": "0.98",
       "color": "f5c518",
-      "rank": 54
-    },
-    "kingcharleslzy-ai/dsh-purge": {
-      "file": "kingcharleslzy-ai__dsh-purge.json",
-      "message": "0.98",
-      "color": "f5c518",
-      "rank": 55
-    },
-    "op7418/dsh-guizang-design": {
-      "file": "op7418__dsh-guizang-design.json",
-      "message": "0.98",
-      "color": "f5c518",
-      "rank": 56
-    },
-    "liangmianya/dsh-synapse": {
-      "file": "liangmianya__dsh-synapse.json",
-      "message": "0.98",
-      "color": "f5c518",
-      "rank": 57
-    },
-    "LivXue/dsh-plugin-shop": {
-      "file": "LivXue__dsh-plugin-shop.json",
-      "message": "0.98",
-      "color": "f5c518",
-      "rank": 58
-    },
-    "ADWMC/helm-d": {
-      "file": "ADWMC__helm-d.json",
-      "message": "0.98",
-      "color": "f5c518",
-      "rank": 59
+      "rank": 52
     },
     "XDTrees/dsh-xdpool": {
       "file": "XDTrees__dsh-xdpool.json",
       "message": "0.98",
       "color": "f5c518",
-      "rank": 60
+      "rank": 53
     },
-    "Anionex/dsh-vision-toolkit": {
-      "file": "Anionex__dsh-vision-toolkit.json",
+    "Small-tailqwq/dsh-deep-whale": {
+      "file": "Small-tailqwq__dsh-deep-whale.json",
       "message": "0.98",
       "color": "f5c518",
-      "rank": 61
+      "rank": 54
     },
-    "LiPu-jpg/Openwrite": {
-      "file": "LiPu-jpg__Openwrite.json",
+    "c1overzz/dsh-bili-scroll": {
+      "file": "c1overzz__dsh-bili-scroll.json",
       "message": "0.98",
       "color": "f5c518",
-      "rank": 62
+      "rank": 55
     },
-    "chenkezhen480/dsh-world": {
-      "file": "chenkezhen480__dsh-world.json",
+    "kingcharleslzy-ai/dsh-purge": {
+      "file": "kingcharleslzy-ai__dsh-purge.json",
       "message": "0.98",
       "color": "f5c518",
-      "rank": 63
+      "rank": 56
     },
-    "yyh-001/dsh-meme": {
-      "file": "yyh-001__dsh-meme.json",
+    "LivXue/dsh-plugin-shop": {
+      "file": "LivXue__dsh-plugin-shop.json",
       "message": "0.98",
       "color": "f5c518",
-      "rank": 64
+      "rank": 57
     },
-    "Roland0511/dsh-marktext": {
-      "file": "Roland0511__dsh-marktext.json",
+    "op7418/dsh-guizang-design": {
+      "file": "op7418__dsh-guizang-design.json",
       "message": "0.98",
       "color": "f5c518",
-      "rank": 65
+      "rank": 58
     },
     "MichengAI/dsh-skills-manager": {
       "file": "MichengAI__dsh-skills-manager.json",
       "message": "0.98",
       "color": "f5c518",
-      "rank": 66
+      "rank": 59
     },
-    "zhuyansen/new-term-radar": {
-      "file": "zhuyansen__new-term-radar.json",
+    "V1ki/dsh-plugin-subscriptions": {
+      "file": "V1ki__dsh-plugin-subscriptions.json",
       "message": "0.98",
       "color": "f5c518",
-      "rank": 67
+      "rank": 60
     },
-    "lijiaqi-AI-Product-Manager/dsh-agent-compare": {
-      "file": "lijiaqi-AI-Product-Manager__dsh-agent-compare.json",
+    "liangmianya/dsh-synapse": {
+      "file": "liangmianya__dsh-synapse.json",
       "message": "0.98",
       "color": "f5c518",
-      "rank": 68
-    },
-    "Ikalus1988/MisakaNet": {
-      "file": "Ikalus1988__MisakaNet.json",
-      "message": "0.98",
-      "color": "f5c518",
-      "rank": 69
+      "rank": 61
     },
     "SAOS-3624/dsh-video-storyboard": {
       "file": "SAOS-3624__dsh-video-storyboard.json",
       "message": "0.98",
       "color": "f5c518",
+      "rank": 62
+    },
+    "ADWMC/helm-d": {
+      "file": "ADWMC__helm-d.json",
+      "message": "0.98",
+      "color": "f5c518",
+      "rank": 63
+    },
+    "chenkezhen480/dsh-world": {
+      "file": "chenkezhen480__dsh-world.json",
+      "message": "0.98",
+      "color": "f5c518",
+      "rank": 64
+    },
+    "Anionex/dsh-vision-toolkit": {
+      "file": "Anionex__dsh-vision-toolkit.json",
+      "message": "0.98",
+      "color": "f5c518",
+      "rank": 65
+    },
+    "LiPu-jpg/Openwrite": {
+      "file": "LiPu-jpg__Openwrite.json",
+      "message": "0.98",
+      "color": "f5c518",
+      "rank": 66
+    },
+    "yyh-001/dsh-meme": {
+      "file": "yyh-001__dsh-meme.json",
+      "message": "0.98",
+      "color": "f5c518",
+      "rank": 67
+    },
+    "Ikalus1988/MisakaNet": {
+      "file": "Ikalus1988__MisakaNet.json",
+      "message": "0.98",
+      "color": "f5c518",
+      "rank": 68
+    },
+    "zhuyansen/new-term-radar": {
+      "file": "zhuyansen__new-term-radar.json",
+      "message": "0.97",
+      "color": "f5c518",
+      "rank": 69
+    },
+    "Roland0511/dsh-marktext": {
+      "file": "Roland0511__dsh-marktext.json",
+      "message": "0.97",
+      "color": "f5c518",
       "rank": 70
+    },
+    "lijiaqi-AI-Product-Manager/dsh-agent-compare": {
+      "file": "lijiaqi-AI-Product-Manager__dsh-agent-compare.json",
+      "message": "0.97",
+      "color": "f5c518",
+      "rank": 71
     },
     "liustack/modsearch": {
       "file": "liustack__modsearch.json",
       "message": "0.97",
       "color": "f5c518",
-      "rank": 71
+      "rank": 72
     },
     "EthanYoQ/Invoice-Downloader": {
       "file": "EthanYoQ__Invoice-Downloader.json",
       "message": "0.97",
       "color": "f5c518",
-      "rank": 72
+      "rank": 73
     },
     "Yuuyuko-uu/dsh-fish-memory": {
       "file": "Yuuyuko-uu__dsh-fish-memory.json",
       "message": "0.97",
       "color": "f5c518",
-      "rank": 73
+      "rank": 74
     },
     "text2future/flowix": {
       "file": "text2future__flowix.json",
       "message": "0.97",
       "color": "f5c518",
-      "rank": 74
+      "rank": 75
     },
     "WSL043/dsh-codex-subscription": {
       "file": "WSL043__dsh-codex-subscription.json",
       "message": "0.97",
       "color": "f5c518",
-      "rank": 75
-    },
-    "V1ki/dsh-plugin-subscriptions": {
-      "file": "V1ki__dsh-plugin-subscriptions.json",
-      "message": "0.97",
-      "color": "f5c518",
       "rank": 76
     },
-    "vibeinging/dsh-desktop": {
-      "file": "vibeinging__dsh-desktop.json",
+    "Mars-Sea/dsh-commandcode-provider": {
+      "file": "Mars-Sea__dsh-commandcode-provider.json",
       "message": "0.97",
       "color": "f5c518",
       "rank": 77
     },
-    "Mars-Sea/dsh-commandcode-provider": {
-      "file": "Mars-Sea__dsh-commandcode-provider.json",
+    "vibeinging/dsh-desktop": {
+      "file": "vibeinging__dsh-desktop.json",
       "message": "0.97",
       "color": "f5c518",
       "rank": 78
@@ -482,74 +482,74 @@
       "color": "f5c518",
       "rank": 80
     },
-    "tianacloud/dsh-tiana": {
-      "file": "tianacloud__dsh-tiana.json",
-      "message": "0.97",
-      "color": "f5c518",
-      "rank": 81
-    },
     "Jestions-dev/dsh-download-server": {
       "file": "Jestions-dev__dsh-download-server.json",
       "message": "0.97",
       "color": "f5c518",
-      "rank": 82
-    },
-    "toby-bridges/api-relay-audit": {
-      "file": "toby-bridges__api-relay-audit.json",
-      "message": "0.97",
-      "color": "f5c518",
-      "rank": 83
+      "rank": 81
     },
     "FeatherHunter/dsh-mattpocock-skills-deck": {
       "file": "FeatherHunter__dsh-mattpocock-skills-deck.json",
       "message": "0.97",
       "color": "f5c518",
-      "rank": 84
+      "rank": 82
+    },
+    "tianacloud/dsh-tiana": {
+      "file": "tianacloud__dsh-tiana.json",
+      "message": "0.97",
+      "color": "f5c518",
+      "rank": 83
     },
     "zhuzhaoyun/Molio": {
       "file": "zhuzhaoyun__Molio.json",
       "message": "0.96",
       "color": "f5c518",
+      "rank": 84
+    },
+    "toby-bridges/api-relay-audit": {
+      "file": "toby-bridges__api-relay-audit.json",
+      "message": "0.96",
+      "color": "f5c518",
       "rank": 85
-    },
-    "Windsander/Mebular": {
-      "file": "Windsander__Mebular.json",
-      "message": "0.96",
-      "color": "f5c518",
-      "rank": 86
-    },
-    "1692775560/dsh-Mimir-Academic-research": {
-      "file": "1692775560__dsh-Mimir-Academic-research.json",
-      "message": "0.96",
-      "color": "f5c518",
-      "rank": 87
-    },
-    "sandbaseai/sandbase-harness": {
-      "file": "sandbaseai__sandbase-harness.json",
-      "message": "0.96",
-      "color": "f5c518",
-      "rank": 88
-    },
-    "xiajiajun516/dsh-config-manager": {
-      "file": "xiajiajun516__dsh-config-manager.json",
-      "message": "0.96",
-      "color": "f5c518",
-      "rank": 89
-    },
-    "woniuniuniu/dsh-media-desk": {
-      "file": "woniuniuniu__dsh-media-desk.json",
-      "message": "0.96",
-      "color": "f5c518",
-      "rank": 90
     },
     "meka-im/google-trends-for-agent": {
       "file": "meka-im__google-trends-for-agent.json",
       "message": "0.96",
       "color": "f5c518",
-      "rank": 91
+      "rank": 86
+    },
+    "Windsander/Mebular": {
+      "file": "Windsander__Mebular.json",
+      "message": "0.96",
+      "color": "f5c518",
+      "rank": 87
+    },
+    "xiajiajun516/dsh-config-manager": {
+      "file": "xiajiajun516__dsh-config-manager.json",
+      "message": "0.96",
+      "color": "f5c518",
+      "rank": 88
+    },
+    "1692775560/dsh-Mimir-Academic-research": {
+      "file": "1692775560__dsh-Mimir-Academic-research.json",
+      "message": "0.96",
+      "color": "f5c518",
+      "rank": 89
     },
     "flymysql/dsh-remote": {
       "file": "flymysql__dsh-remote.json",
+      "message": "0.96",
+      "color": "f5c518",
+      "rank": 90
+    },
+    "sandbaseai/sandbase-harness": {
+      "file": "sandbaseai__sandbase-harness.json",
+      "message": "0.96",
+      "color": "f5c518",
+      "rank": 91
+    },
+    "woniuniuniu/dsh-media-desk": {
+      "file": "woniuniuniu__dsh-media-desk.json",
       "message": "0.96",
       "color": "f5c518",
       "rank": 92
@@ -566,38 +566,38 @@
       "color": "f5c518",
       "rank": 94
     },
-    "Phant0Meow/dsh-meow-memory": {
-      "file": "Phant0Meow__dsh-meow-memory.json",
-      "message": "0.95",
+    "AIpRoBuilder/FlowX": {
+      "file": "AIpRoBuilder__FlowX.json",
+      "message": "0.96",
       "color": "f5c518",
       "rank": 95
     },
-    "webkubor/dsh-bloom-theme": {
-      "file": "webkubor__dsh-bloom-theme.json",
-      "message": "0.95",
+    "theBigGavin/marketingdashboard": {
+      "file": "theBigGavin__marketingdashboard.json",
+      "message": "0.96",
       "color": "f5c518",
       "rank": 96
     },
-    "techflag/workdsh": {
-      "file": "techflag__workdsh.json",
-      "message": "0.95",
+    "webkubor/dsh-bloom-theme": {
+      "file": "webkubor__dsh-bloom-theme.json",
+      "message": "0.96",
       "color": "f5c518",
       "rank": 97
     },
-    "theBigGavin/marketingdashboard": {
-      "file": "theBigGavin__marketingdashboard.json",
+    "Nwflower/dsh-chat-import": {
+      "file": "Nwflower__dsh-chat-import.json",
       "message": "0.95",
       "color": "f5c518",
       "rank": 98
     },
-    "AIpRoBuilder/FlowX": {
-      "file": "AIpRoBuilder__FlowX.json",
+    "Phant0Meow/dsh-meow-memory": {
+      "file": "Phant0Meow__dsh-meow-memory.json",
       "message": "0.95",
       "color": "f5c518",
       "rank": 99
     },
-    "zhaoolee/notes": {
-      "file": "zhaoolee__notes.json",
+    "techflag/workdsh": {
+      "file": "techflag__workdsh.json",
       "message": "0.95",
       "color": "f5c518",
       "rank": 100
@@ -608,296 +608,296 @@
       "color": "f5c518",
       "rank": 101
     },
-    "runzhliu/welink": {
-      "file": "runzhliu__welink.json",
+    "zhaoolee/notes": {
+      "file": "zhaoolee__notes.json",
       "message": "0.95",
       "color": "f5c518",
       "rank": 102
-    },
-    "SiriLee/dsh-rewind": {
-      "file": "SiriLee__dsh-rewind.json",
-      "message": "0.95",
-      "color": "f5c518",
-      "rank": 103
     },
     "amlyczz/dsh-agy-link": {
       "file": "amlyczz__dsh-agy-link.json",
       "message": "0.95",
       "color": "f5c518",
-      "rank": 104
+      "rank": 103
     },
     "regrevia/Envoy": {
       "file": "regrevia__Envoy.json",
       "message": "0.95",
       "color": "f5c518",
+      "rank": 104
+    },
+    "SiriLee/dsh-rewind": {
+      "file": "SiriLee__dsh-rewind.json",
+      "message": "0.95",
+      "color": "f5c518",
       "rank": 105
     },
-    "Nwflower/dsh-chat-import": {
-      "file": "Nwflower__dsh-chat-import.json",
+    "runzhliu/welink": {
+      "file": "runzhliu__welink.json",
       "message": "0.95",
       "color": "f5c518",
       "rank": 106
-    },
-    "xiaoso456/dsh-workflow-lite": {
-      "file": "xiaoso456__dsh-workflow-lite.json",
-      "message": "0.95",
-      "color": "f5c518",
-      "rank": 107
-    },
-    "MichengAI/dsh-agency-agents": {
-      "file": "MichengAI__dsh-agency-agents.json",
-      "message": "0.95",
-      "color": "f5c518",
-      "rank": 108
     },
     "LarryE135/dsh-flash-presets": {
       "file": "LarryE135__dsh-flash-presets.json",
       "message": "0.95",
       "color": "f5c518",
-      "rank": 109
-    },
-    "MichengAI/dsh-codex-ui": {
-      "file": "MichengAI__dsh-codex-ui.json",
-      "message": "0.95",
-      "color": "f5c518",
-      "rank": 110
+      "rank": 107
     },
     "zaofan-make/dsh-qqbot": {
       "file": "zaofan-make__dsh-qqbot.json",
       "message": "0.95",
       "color": "f5c518",
+      "rank": 108
+    },
+    "xiaoso456/dsh-workflow-lite": {
+      "file": "xiaoso456__dsh-workflow-lite.json",
+      "message": "0.95",
+      "color": "f5c518",
+      "rank": 109
+    },
+    "MichengAI/dsh-agency-agents": {
+      "file": "MichengAI__dsh-agency-agents.json",
+      "message": "0.95",
+      "color": "f5c518",
+      "rank": 110
+    },
+    "taxueseek/argo": {
+      "file": "taxueseek__argo.json",
+      "message": "0.95",
+      "color": "f5c518",
       "rank": 111
     },
-    "Fishquito7/dsh-skill-mcp-panel": {
-      "file": "Fishquito7__dsh-skill-mcp-panel.json",
+    "MichengAI/dsh-codex-ui": {
+      "file": "MichengAI__dsh-codex-ui.json",
       "message": "0.95",
       "color": "f5c518",
       "rank": 112
-    },
-    "Nagi-ovo/dsh-ads": {
-      "file": "Nagi-ovo__dsh-ads.json",
-      "message": "0.94",
-      "color": "f5c518",
-      "rank": 113
     },
     "OrderG-X/dsh-design-studio": {
       "file": "OrderG-X__dsh-design-studio.json",
       "message": "0.94",
       "color": "f5c518",
+      "rank": 113
+    },
+    "Fishquito7/dsh-skill-mcp-panel": {
+      "file": "Fishquito7__dsh-skill-mcp-panel.json",
+      "message": "0.94",
+      "color": "f5c518",
       "rank": 114
+    },
+    "Nagi-ovo/dsh-ads": {
+      "file": "Nagi-ovo__dsh-ads.json",
+      "message": "0.94",
+      "color": "f5c518",
+      "rank": 115
     },
     "xqpsec/dsh-jailbreak": {
       "file": "xqpsec__dsh-jailbreak.json",
       "message": "0.94",
       "color": "f5c518",
-      "rank": 115
-    },
-    "HanaAyane/dsh-reasoning-effort": {
-      "file": "HanaAyane__dsh-reasoning-effort.json",
-      "message": "0.94",
-      "color": "f5c518",
       "rank": 116
-    },
-    "taxueseek/argo": {
-      "file": "taxueseek__argo.json",
-      "message": "0.94",
-      "color": "f5c518",
-      "rank": 117
     },
     "wenbin-wb/dsh-bridge": {
       "file": "wenbin-wb__dsh-bridge.json",
       "message": "0.94",
       "color": "f5c518",
+      "rank": 117
+    },
+    "HanaAyane/dsh-reasoning-effort": {
+      "file": "HanaAyane__dsh-reasoning-effort.json",
+      "message": "0.94",
+      "color": "f5c518",
       "rank": 118
-    },
-    "gitroomhq/postiz-agent": {
-      "file": "gitroomhq__postiz-agent.json",
-      "message": "0.94",
-      "color": "f5c518",
-      "rank": 119
-    },
-    "lizi600jin/dsh-ensp": {
-      "file": "lizi600jin__dsh-ensp.json",
-      "message": "0.94",
-      "color": "f5c518",
-      "rank": 120
-    },
-    "slow-stack/mneme": {
-      "file": "slow-stack__mneme.json",
-      "message": "0.94",
-      "color": "f5c518",
-      "rank": 121
-    },
-    "LiarMTTT/TavernWeave": {
-      "file": "LiarMTTT__TavernWeave.json",
-      "message": "0.94",
-      "color": "f5c518",
-      "rank": 122
-    },
-    "Microqian2th/dsh-codex-effort-slider": {
-      "file": "Microqian2th__dsh-codex-effort-slider.json",
-      "message": "0.94",
-      "color": "f5c518",
-      "rank": 123
-    },
-    "EternalNight996/memory-eternal": {
-      "file": "EternalNight996__memory-eternal.json",
-      "message": "0.94",
-      "color": "f5c518",
-      "rank": 124
-    },
-    "scarletkc/Hatoba": {
-      "file": "scarletkc__Hatoba.json",
-      "message": "0.94",
-      "color": "f5c518",
-      "rank": 125
-    },
-    "JialaoLiu/dsh-baton": {
-      "file": "JialaoLiu__dsh-baton.json",
-      "message": "0.94",
-      "color": "f5c518",
-      "rank": 126
-    },
-    "Yuuyuko-uu/dsh-speak-up": {
-      "file": "Yuuyuko-uu__dsh-speak-up.json",
-      "message": "0.94",
-      "color": "f5c518",
-      "rank": 127
-    },
-    "fourzkw/dsh-drawai": {
-      "file": "fourzkw__dsh-drawai.json",
-      "message": "0.94",
-      "color": "f5c518",
-      "rank": 128
-    },
-    "wm-1688/dsh-workbench": {
-      "file": "wm-1688__dsh-workbench.json",
-      "message": "0.94",
-      "color": "f5c518",
-      "rank": 129
-    },
-    "01Virex/dsh-status-rotator": {
-      "file": "01Virex__dsh-status-rotator.json",
-      "message": "0.94",
-      "color": "f5c518",
-      "rank": 130
-    },
-    "mochi-fish/dsh-fish": {
-      "file": "mochi-fish__dsh-fish.json",
-      "message": "0.94",
-      "color": "f5c518",
-      "rank": 131
-    },
-    "Sutera-Diffusus/dsh-whale-musume": {
-      "file": "Sutera-Diffusus__dsh-whale-musume.json",
-      "message": "0.94",
-      "color": "f5c518",
-      "rank": 132
-    },
-    "wssfk12138/dsh-damage-pulse": {
-      "file": "wssfk12138__dsh-damage-pulse.json",
-      "message": "0.94",
-      "color": "f5c518",
-      "rank": 133
-    },
-    "iJetLi/dsh-providers-hub": {
-      "file": "iJetLi__dsh-providers-hub.json",
-      "message": "0.94",
-      "color": "f5c518",
-      "rank": 134
     },
     "PerryLink/dsh-auto-review": {
       "file": "PerryLink__dsh-auto-review.json",
       "message": "0.94",
       "color": "f5c518",
+      "rank": 119
+    },
+    "EternalNight996/memory-eternal": {
+      "file": "EternalNight996__memory-eternal.json",
+      "message": "0.94",
+      "color": "f5c518",
+      "rank": 120
+    },
+    "fourzkw/dsh-drawai": {
+      "file": "fourzkw__dsh-drawai.json",
+      "message": "0.94",
+      "color": "f5c518",
+      "rank": 121
+    },
+    "gitroomhq/postiz-agent": {
+      "file": "gitroomhq__postiz-agent.json",
+      "message": "0.94",
+      "color": "f5c518",
+      "rank": 122
+    },
+    "lizi600jin/dsh-ensp": {
+      "file": "lizi600jin__dsh-ensp.json",
+      "message": "0.94",
+      "color": "f5c518",
+      "rank": 123
+    },
+    "slow-stack/mneme": {
+      "file": "slow-stack__mneme.json",
+      "message": "0.94",
+      "color": "f5c518",
+      "rank": 124
+    },
+    "Microqian2th/dsh-codex-effort-slider": {
+      "file": "Microqian2th__dsh-codex-effort-slider.json",
+      "message": "0.94",
+      "color": "f5c518",
+      "rank": 125
+    },
+    "LiarMTTT/TavernWeave": {
+      "file": "LiarMTTT__TavernWeave.json",
+      "message": "0.94",
+      "color": "f5c518",
+      "rank": 126
+    },
+    "mochi-fish/dsh-fish": {
+      "file": "mochi-fish__dsh-fish.json",
+      "message": "0.94",
+      "color": "f5c518",
+      "rank": 127
+    },
+    "JialaoLiu/dsh-baton": {
+      "file": "JialaoLiu__dsh-baton.json",
+      "message": "0.94",
+      "color": "f5c518",
+      "rank": 128
+    },
+    "scarletkc/Hatoba": {
+      "file": "scarletkc__Hatoba.json",
+      "message": "0.94",
+      "color": "f5c518",
+      "rank": 129
+    },
+    "Sutera-Diffusus/dsh-whale-musume": {
+      "file": "Sutera-Diffusus__dsh-whale-musume.json",
+      "message": "0.94",
+      "color": "f5c518",
+      "rank": 130
+    },
+    "Yuuyuko-uu/dsh-speak-up": {
+      "file": "Yuuyuko-uu__dsh-speak-up.json",
+      "message": "0.94",
+      "color": "f5c518",
+      "rank": 131
+    },
+    "wm-1688/dsh-workbench": {
+      "file": "wm-1688__dsh-workbench.json",
+      "message": "0.94",
+      "color": "f5c518",
+      "rank": 132
+    },
+    "iJetLi/dsh-providers-hub": {
+      "file": "iJetLi__dsh-providers-hub.json",
+      "message": "0.94",
+      "color": "f5c518",
+      "rank": 133
+    },
+    "01Virex/dsh-status-rotator": {
+      "file": "01Virex__dsh-status-rotator.json",
+      "message": "0.94",
+      "color": "f5c518",
+      "rank": 134
+    },
+    "PerryLink/dsh-industry-research": {
+      "file": "PerryLink__dsh-industry-research.json",
+      "message": "0.94",
+      "color": "f5c518",
       "rank": 135
+    },
+    "wssfk12138/dsh-damage-pulse": {
+      "file": "wssfk12138__dsh-damage-pulse.json",
+      "message": "0.93",
+      "color": "f5c518",
+      "rank": 136
+    },
+    "PerryLink/dsh-research-report": {
+      "file": "PerryLink__dsh-research-report.json",
+      "message": "0.93",
+      "color": "f5c518",
+      "rank": 137
     },
     "yannicksong0106/dsh-550c-boot": {
       "file": "yannicksong0106__dsh-550c-boot.json",
       "message": "0.93",
       "color": "f5c518",
-      "rank": 136
-    },
-    "dickpy/dsh-imagegen": {
-      "file": "dickpy__dsh-imagegen.json",
-      "message": "0.93",
-      "color": "f5c518",
-      "rank": 137
-    },
-    "wqty123/dsh-browser": {
-      "file": "wqty123__dsh-browser.json",
-      "message": "0.93",
-      "color": "f5c518",
       "rank": 138
-    },
-    "Miaotofu01/Study-Mate": {
-      "file": "Miaotofu01__Study-Mate.json",
-      "message": "0.93",
-      "color": "f5c518",
-      "rank": 139
-    },
-    "bradeGithub/DSH-Plugins-Marketplace": {
-      "file": "bradeGithub__DSH-Plugins-Marketplace.json",
-      "message": "0.93",
-      "color": "f5c518",
-      "rank": 140
-    },
-    "Aik358/dsh-auto-memory": {
-      "file": "Aik358__dsh-auto-memory.json",
-      "message": "0.93",
-      "color": "f5c518",
-      "rank": 141
     },
     "EricWang1358/dsh-web-studyhub": {
       "file": "EricWang1358__dsh-web-studyhub.json",
       "message": "0.93",
       "color": "f5c518",
+      "rank": 139
+    },
+    "dickpy/dsh-imagegen": {
+      "file": "dickpy__dsh-imagegen.json",
+      "message": "0.93",
+      "color": "f5c518",
+      "rank": 140
+    },
+    "wqty123/dsh-browser": {
+      "file": "wqty123__dsh-browser.json",
+      "message": "0.93",
+      "color": "f5c518",
+      "rank": 141
+    },
+    "Miaotofu01/Study-Mate": {
+      "file": "Miaotofu01__Study-Mate.json",
+      "message": "0.93",
+      "color": "f5c518",
       "rank": 142
     },
-    "chokwinlee/deepseek-harness-desktop": {
-      "file": "chokwinlee__deepseek-harness-desktop.json",
+    "bradeGithub/DSH-Plugins-Marketplace": {
+      "file": "bradeGithub__DSH-Plugins-Marketplace.json",
       "message": "0.93",
       "color": "f5c518",
       "rank": 143
     },
-    "tinqiao-oss/engramory": {
-      "file": "tinqiao-oss__engramory.json",
+    "Aik358/dsh-auto-memory": {
+      "file": "Aik358__dsh-auto-memory.json",
       "message": "0.93",
       "color": "f5c518",
       "rank": 144
-    },
-    "dhicoc/dsh-reverse-skill": {
-      "file": "dhicoc__dsh-reverse-skill.json",
-      "message": "0.93",
-      "color": "f5c518",
-      "rank": 145
-    },
-    "PerryLink/dsh-industry-research": {
-      "file": "PerryLink__dsh-industry-research.json",
-      "message": "0.93",
-      "color": "f5c518",
-      "rank": 146
     },
     "jaccen/Awesome-Gaussian-Skills": {
       "file": "jaccen__Awesome-Gaussian-Skills.json",
       "message": "0.93",
       "color": "f5c518",
+      "rank": 145
+    },
+    "chokwinlee/deepseek-harness-desktop": {
+      "file": "chokwinlee__deepseek-harness-desktop.json",
+      "message": "0.93",
+      "color": "f5c518",
+      "rank": 146
+    },
+    "dhicoc/dsh-reverse-skill": {
+      "file": "dhicoc__dsh-reverse-skill.json",
+      "message": "0.93",
+      "color": "f5c518",
       "rank": 147
+    },
+    "tinqiao-oss/engramory": {
+      "file": "tinqiao-oss__engramory.json",
+      "message": "0.93",
+      "color": "f5c518",
+      "rank": 148
     },
     "lire1131/dsh-undo-savepoint": {
       "file": "lire1131__dsh-undo-savepoint.json",
       "message": "0.93",
       "color": "f5c518",
-      "rank": 148
+      "rank": 149
     },
     "Ychris12138/dsh-usage-stats": {
       "file": "Ychris12138__dsh-usage-stats.json",
-      "message": "0.93",
-      "color": "f5c518",
-      "rank": 149
-    },
-    "PerryLink/dsh-research-report": {
-      "file": "PerryLink__dsh-research-report.json",
       "message": "0.93",
       "color": "f5c518",
       "rank": 150
@@ -932,14 +932,14 @@
       "color": "f5c518",
       "rank": 155
     },
-    "franksong2702/dsh-codex-connect": {
-      "file": "franksong2702__dsh-codex-connect.json",
-      "message": "0.93",
+    "omnimux-ai/omnimux-client": {
+      "file": "omnimux-ai__omnimux-client.json",
+      "message": "0.92",
       "color": "f5c518",
       "rank": 156
     },
-    "omnimux-ai/omnimux-client": {
-      "file": "omnimux-ai__omnimux-client.json",
+    "franksong2702/dsh-codex-connect": {
+      "file": "franksong2702__dsh-codex-connect.json",
       "message": "0.92",
       "color": "f5c518",
       "rank": 157
@@ -950,8 +950,8 @@
       "color": "f5c518",
       "rank": 158
     },
-    "lencx/Minke": {
-      "file": "lencx__Minke.json",
+    "GDWhisper/dsh-ntr": {
+      "file": "GDWhisper__dsh-ntr.json",
       "message": "0.92",
       "color": "f5c518",
       "rank": 159
@@ -962,242 +962,242 @@
       "color": "f5c518",
       "rank": 160
     },
-    "GDWhisper/dsh-ntr": {
-      "file": "GDWhisper__dsh-ntr.json",
+    "lencx/Minke": {
+      "file": "lencx__Minke.json",
       "message": "0.92",
       "color": "f5c518",
       "rank": 161
-    },
-    "regrevia/dsh-unlag": {
-      "file": "regrevia__dsh-unlag.json",
-      "message": "0.92",
-      "color": "f5c518",
-      "rank": 162
-    },
-    "2026heshao/dsh-armory": {
-      "file": "2026heshao__dsh-armory.json",
-      "message": "0.92",
-      "color": "f5c518",
-      "rank": 163
     },
     "topmindspace/dsh-super-kanban": {
       "file": "topmindspace__dsh-super-kanban.json",
       "message": "0.92",
       "color": "f5c518",
-      "rank": 164
-    },
-    "PKUfudawei/dsh-capability-menu": {
-      "file": "PKUfudawei__dsh-capability-menu.json",
-      "message": "0.92",
-      "color": "f5c518",
-      "rank": 165
-    },
-    "ximizhou/convenient_window_free": {
-      "file": "ximizhou__convenient_window_free.json",
-      "message": "0.92",
-      "color": "f5c518",
-      "rank": 166
-    },
-    "HsiangNianian/dsh-auto-continue": {
-      "file": "HsiangNianian__dsh-auto-continue.json",
-      "message": "0.92",
-      "color": "f5c518",
-      "rank": 167
-    },
-    "oriliz/agent-crop": {
-      "file": "oriliz__agent-crop.json",
-      "message": "0.92",
-      "color": "f5c518",
-      "rank": 168
+      "rank": 162
     },
     "tencent-connect/dsh-qqbot": {
       "file": "tencent-connect__dsh-qqbot.json",
       "message": "0.92",
       "color": "f5c518",
-      "rank": 169
+      "rank": 163
     },
-    "LeeRolling/dsh-boot-suite": {
-      "file": "LeeRolling__dsh-boot-suite.json",
+    "regrevia/dsh-unlag": {
+      "file": "regrevia__dsh-unlag.json",
       "message": "0.92",
       "color": "f5c518",
-      "rank": 170
+      "rank": 164
+    },
+    "2026heshao/dsh-armory": {
+      "file": "2026heshao__dsh-armory.json",
+      "message": "0.92",
+      "color": "f5c518",
+      "rank": 165
     },
     "gluztm/dsh-chief": {
       "file": "gluztm__dsh-chief.json",
       "message": "0.92",
       "color": "f5c518",
-      "rank": 171
+      "rank": 166
     },
-    "ZSeven-W/dsh-ios": {
-      "file": "ZSeven-W__dsh-ios.json",
+    "duhu2000/dsh-mcp-connector": {
+      "file": "duhu2000__dsh-mcp-connector.json",
       "message": "0.92",
       "color": "f5c518",
-      "rank": 172
-    },
-    "volcengine/ark-cli": {
-      "file": "volcengine__ark-cli.json",
-      "message": "0.92",
-      "color": "f5c518",
-      "rank": 173
-    },
-    "a86582751/dsh-nexttavern": {
-      "file": "a86582751__dsh-nexttavern.json",
-      "message": "0.92",
-      "color": "f5c518",
-      "rank": 174
-    },
-    "momasiku/dsh-pilot": {
-      "file": "momasiku__dsh-pilot.json",
-      "message": "0.92",
-      "color": "f5c518",
-      "rank": 175
-    },
-    "MJ-CJM/DSH-Bot": {
-      "file": "MJ-CJM__DSH-Bot.json",
-      "message": "0.92",
-      "color": "f5c518",
-      "rank": 176
+      "rank": 167
     },
     "MichengAI/dsh-im-connect": {
       "file": "MichengAI__dsh-im-connect.json",
       "message": "0.92",
       "color": "f5c518",
+      "rank": 168
+    },
+    "PKUfudawei/dsh-capability-menu": {
+      "file": "PKUfudawei__dsh-capability-menu.json",
+      "message": "0.92",
+      "color": "f5c518",
+      "rank": 169
+    },
+    "ximizhou/convenient_window_free": {
+      "file": "ximizhou__convenient_window_free.json",
+      "message": "0.92",
+      "color": "f5c518",
+      "rank": 170
+    },
+    "Mt-Youya/dsh-plugins": {
+      "file": "Mt-Youya__dsh-plugins.json",
+      "message": "0.92",
+      "color": "f5c518",
+      "rank": 171
+    },
+    "HsiangNianian/dsh-auto-continue": {
+      "file": "HsiangNianian__dsh-auto-continue.json",
+      "message": "0.92",
+      "color": "f5c518",
+      "rank": 172
+    },
+    "LeeRolling/dsh-boot-suite": {
+      "file": "LeeRolling__dsh-boot-suite.json",
+      "message": "0.92",
+      "color": "f5c518",
+      "rank": 173
+    },
+    "oriliz/agent-crop": {
+      "file": "oriliz__agent-crop.json",
+      "message": "0.92",
+      "color": "f5c518",
+      "rank": 174
+    },
+    "ZSeven-W/dsh-ios": {
+      "file": "ZSeven-W__dsh-ios.json",
+      "message": "0.92",
+      "color": "f5c518",
+      "rank": 175
+    },
+    "PerryLink/dsh-memento": {
+      "file": "PerryLink__dsh-memento.json",
+      "message": "0.92",
+      "color": "f5c518",
+      "rank": 176
+    },
+    "volcengine/ark-cli": {
+      "file": "volcengine__ark-cli.json",
+      "message": "0.92",
+      "color": "f5c518",
       "rank": 177
+    },
+    "PerryLink/dsh-permission-rules": {
+      "file": "PerryLink__dsh-permission-rules.json",
+      "message": "0.92",
+      "color": "f5c518",
+      "rank": 178
+    },
+    "MJ-CJM/DSH-Bot": {
+      "file": "MJ-CJM__DSH-Bot.json",
+      "message": "0.92",
+      "color": "f5c518",
+      "rank": 179
+    },
+    "a86582751/dsh-nexttavern": {
+      "file": "a86582751__dsh-nexttavern.json",
+      "message": "0.92",
+      "color": "f5c518",
+      "rank": 180
+    },
+    "momasiku/dsh-pilot": {
+      "file": "momasiku__dsh-pilot.json",
+      "message": "0.92",
+      "color": "f5c518",
+      "rank": 181
     },
     "Noob-stupid/dsh-plugin-gating-hub": {
       "file": "Noob-stupid__dsh-plugin-gating-hub.json",
       "message": "0.91",
       "color": "f5c518",
-      "rank": 178
+      "rank": 182
+    },
+    "Tabbit-Browser/dsh-tabbit": {
+      "file": "Tabbit-Browser__dsh-tabbit.json",
+      "message": "0.91",
+      "color": "f5c518",
+      "rank": 183
     },
     "Fishsb/dsh-voice-prompt-enhancer": {
       "file": "Fishsb__dsh-voice-prompt-enhancer.json",
       "message": "0.91",
       "color": "f5c518",
-      "rank": 179
+      "rank": 184
     },
     "HiSeax/dsh-windows-superagent": {
       "file": "HiSeax__dsh-windows-superagent.json",
       "message": "0.91",
       "color": "f5c518",
-      "rank": 180
+      "rank": 185
     },
     "sjh9714/dsh-win32": {
       "file": "sjh9714__dsh-win32.json",
       "message": "0.91",
       "color": "f5c518",
-      "rank": 181
+      "rank": 186
     },
     "Nagi-ovo/dsh-visualize": {
       "file": "Nagi-ovo__dsh-visualize.json",
       "message": "0.91",
       "color": "f5c518",
-      "rank": 182
-    },
-    "luobosibing2/dsh-jev-plugin": {
-      "file": "luobosibing2__dsh-jev-plugin.json",
-      "message": "0.91",
-      "color": "f5c518",
-      "rank": 183
-    },
-    "Oscar-Williams/dsh-deepcanary": {
-      "file": "Oscar-Williams__dsh-deepcanary.json",
-      "message": "0.91",
-      "color": "f5c518",
-      "rank": 184
-    },
-    "PerryLink/dsh-memento": {
-      "file": "PerryLink__dsh-memento.json",
-      "message": "0.91",
-      "color": "f5c518",
-      "rank": 185
-    },
-    "Clarklevis1995/dsh-plugin-mobile-gateway": {
-      "file": "Clarklevis1995__dsh-plugin-mobile-gateway.json",
-      "message": "0.91",
-      "color": "f5c518",
-      "rank": 186
-    },
-    "duhu2000/dsh-mcp-connector": {
-      "file": "duhu2000__dsh-mcp-connector.json",
-      "message": "0.91",
-      "color": "f5c518",
       "rank": 187
-    },
-    "PerryLink/dsh-permission-rules": {
-      "file": "PerryLink__dsh-permission-rules.json",
-      "message": "0.91",
-      "color": "f5c518",
-      "rank": 188
-    },
-    "Contexera/dsh-agent-team": {
-      "file": "Contexera__dsh-agent-team.json",
-      "message": "0.91",
-      "color": "f5c518",
-      "rank": 189
     },
     "fb0sh/dsh-pentester": {
       "file": "fb0sh__dsh-pentester.json",
       "message": "0.91",
       "color": "f5c518",
+      "rank": 188
+    },
+    "luobosibing2/dsh-jev-plugin": {
+      "file": "luobosibing2__dsh-jev-plugin.json",
+      "message": "0.91",
+      "color": "f5c518",
+      "rank": 189
+    },
+    "Oscar-Williams/dsh-deepcanary": {
+      "file": "Oscar-Williams__dsh-deepcanary.json",
+      "message": "0.91",
+      "color": "f5c518",
       "rank": 190
+    },
+    "Contexera/dsh-agent-team": {
+      "file": "Contexera__dsh-agent-team.json",
+      "message": "0.91",
+      "color": "f5c518",
+      "rank": 191
+    },
+    "Clarklevis1995/dsh-plugin-mobile-gateway": {
+      "file": "Clarklevis1995__dsh-plugin-mobile-gateway.json",
+      "message": "0.91",
+      "color": "f5c518",
+      "rank": 192
+    },
+    "Soren-ABT/dsh-knowledge": {
+      "file": "Soren-ABT__dsh-knowledge.json",
+      "message": "0.91",
+      "color": "f5c518",
+      "rank": 193
     },
     "diqierjia/StrataGate-AgentMemory": {
       "file": "diqierjia__StrataGate-AgentMemory.json",
       "message": "0.91",
       "color": "f5c518",
-      "rank": 191
+      "rank": 194
     },
     "linhut/gongwen-skill": {
       "file": "linhut__gongwen-skill.json",
       "message": "0.91",
       "color": "f5c518",
-      "rank": 192
+      "rank": 195
     },
-    "AskTheWay/dsh-auto-memory": {
-      "file": "AskTheWay__dsh-auto-memory.json",
+    "lishize20040802-rgb/dsh-deep-ptc-mode": {
+      "file": "lishize20040802-rgb__dsh-deep-ptc-mode.json",
       "message": "0.91",
       "color": "f5c518",
-      "rank": 193
+      "rank": 196
     },
     "lxj5820/dsh-boot-animation": {
       "file": "lxj5820__dsh-boot-animation.json",
       "message": "0.91",
       "color": "f5c518",
-      "rank": 194
+      "rank": 197
     },
-    "aa2246740/dsh-watcher": {
-      "file": "aa2246740__dsh-watcher.json",
+    "AskTheWay/dsh-auto-memory": {
+      "file": "AskTheWay__dsh-auto-memory.json",
       "message": "0.91",
       "color": "f5c518",
-      "rank": 195
-    },
-    "hkkz9522/dsh-session-manager": {
-      "file": "hkkz9522__dsh-session-manager.json",
-      "message": "0.91",
-      "color": "f5c518",
-      "rank": 196
+      "rank": 198
     },
     "NightFrost42/dsh-compaction-weave": {
       "file": "NightFrost42__dsh-compaction-weave.json",
       "message": "0.91",
       "color": "f5c518",
-      "rank": 197
-    },
-    "ZSeven-W/dsh-android": {
-      "file": "ZSeven-W__dsh-android.json",
-      "message": "0.91",
-      "color": "f5c518",
-      "rank": 198
-    },
-    "q253595422/dsh-imagegen-video": {
-      "file": "q253595422__dsh-imagegen-video.json",
-      "message": "0.91",
-      "color": "f5c518",
       "rank": 199
     },
-    "pengyue-polaron/deepseek-harness-genui": {
-      "file": "pengyue-polaron__deepseek-harness-genui.json",
+    "hkkz9522/dsh-session-manager": {
+      "file": "hkkz9522__dsh-session-manager.json",
       "message": "0.91",
       "color": "f5c518",
       "rank": 200
