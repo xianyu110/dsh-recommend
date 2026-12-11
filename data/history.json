@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-10T10:50:41.756Z"
+    "updatedAt": "2026-12-11T06:18:36.291Z"
   },
   "days": [
     {
@@ -82835,6 +82835,714 @@
           "rank": 100,
           "score": 0.9516,
           "stars": 330,
+          "category": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "total": 8478,
+      "ranked": 8010,
+      "excluded": 468,
+      "top": [
+        {
+          "fullName": "superdesigndev/treg",
+          "rank": 1,
+          "score": 1,
+          "stars": 10684,
+          "category": null
+        },
+        {
+          "fullName": "iflytek/skillhub",
+          "rank": 2,
+          "score": 1,
+          "stars": 5569,
+          "category": null
+        },
+        {
+          "fullName": "tt-a1i/archify",
+          "rank": 3,
+          "score": 0.9999,
+          "stars": 107574,
+          "category": null
+        },
+        {
+          "fullName": "volcengine/OpenViking",
+          "rank": 4,
+          "score": 0.9999,
+          "stars": 43512,
+          "category": null
+        },
+        {
+          "fullName": "anywhere-labs/dsh-desktop",
+          "rank": 5,
+          "score": 0.9999,
+          "stars": 37544,
+          "category": "🛠 基础设施"
+        },
+        {
+          "fullName": "ccch1mneyyy/dsh-TUI",
+          "rank": 6,
+          "score": 0.9999,
+          "stars": 8894,
+          "category": "🛠 基础设施"
+        },
+        {
+          "fullName": "bowenliang123/dsh-context",
+          "rank": 7,
+          "score": 0.9999,
+          "stars": 5753,
+          "category": null
+        },
+        {
+          "fullName": "liguobao/ds-harness-remote",
+          "rank": 8,
+          "score": 0.9999,
+          "stars": 4453,
+          "category": null
+        },
+        {
+          "fullName": "strukto-ai/mirage",
+          "rank": 9,
+          "score": 0.9999,
+          "stars": 4037,
+          "category": null
+        },
+        {
+          "fullName": "flizzywine/dsh-tavern",
+          "rank": 10,
+          "score": 0.9999,
+          "stars": 1953,
+          "category": null
+        },
+        {
+          "fullName": "Yu-tao-Li/dsh-computer-use-win",
+          "rank": 11,
+          "score": 0.9999,
+          "stars": 1124,
+          "category": null
+        },
+        {
+          "fullName": "saya-ch/dsh-mobile",
+          "rank": 12,
+          "score": 0.9999,
+          "stars": 1083,
+          "category": "🔌 单插件"
+        },
+        {
+          "fullName": "omdsh-dev/dsh-mnemon",
+          "rank": 13,
+          "score": 0.9998,
+          "stars": 1243,
+          "category": "🔌 单插件"
+        },
+        {
+          "fullName": "PC2005-cloud/dsh-pet",
+          "rank": 14,
+          "score": 0.9996,
+          "stars": 7150,
+          "category": "🔌 单插件"
+        },
+        {
+          "fullName": "zhoushoujianwork/easyeda-agent",
+          "rank": 15,
+          "score": 0.9996,
+          "stars": 1498,
+          "category": null
+        },
+        {
+          "fullName": "vshulcz/deja-vu",
+          "rank": 16,
+          "score": 0.9993,
+          "stars": 1783,
+          "category": null
+        },
+        {
+          "fullName": "dsh-market/dsh-market",
+          "rank": 17,
+          "score": 0.9989,
+          "stars": 14493,
+          "category": null
+        },
+        {
+          "fullName": "tong-io/tongflow",
+          "rank": 18,
+          "score": 0.9989,
+          "stars": 1050,
+          "category": null
+        },
+        {
+          "fullName": "Ebony-Vinyl/dsh-our-free-model",
+          "rank": 19,
+          "score": 0.9988,
+          "stars": 96964,
+          "category": null
+        },
+        {
+          "fullName": "dataelement/dsh-desktop",
+          "rank": 20,
+          "score": 0.9988,
+          "stars": 20409,
+          "category": "🛠 基础设施"
+        },
+        {
+          "fullName": "zhu1090093659/dsh-web",
+          "rank": 21,
+          "score": 0.9988,
+          "stars": 10790,
+          "category": "🔌 单插件"
+        },
+        {
+          "fullName": "elysia395/dsh-wallpaper-engine",
+          "rank": 22,
+          "score": 0.9988,
+          "stars": 9304,
+          "category": null
+        },
+        {
+          "fullName": "omdsh-dev/DSH-better-sidebar",
+          "rank": 23,
+          "score": 0.9988,
+          "stars": 5462,
+          "category": "🔌 单插件"
+        },
+        {
+          "fullName": "dingminhua/dsh-connect-workbuddy",
+          "rank": 24,
+          "score": 0.9988,
+          "stars": 2434,
+          "category": null
+        },
+        {
+          "fullName": "shanliuling/dsh-image-gen",
+          "rank": 25,
+          "score": 0.9988,
+          "stars": 2105,
+          "category": null
+        },
+        {
+          "fullName": "DDDMUC/dsh-free-search",
+          "rank": 26,
+          "score": 0.9988,
+          "stars": 2023,
+          "category": null
+        },
+        {
+          "fullName": "helloHub1212/dsh-windows-mcp",
+          "rank": 27,
+          "score": 0.9987,
+          "stars": 3568,
+          "category": null
+        },
+        {
+          "fullName": "ningbainb/deepseek-harness-desktop",
+          "rank": 28,
+          "score": 0.9987,
+          "stars": 990,
+          "category": "🛠 基础设施"
+        },
+        {
+          "fullName": "dsh-tauri/deepseek-harness-desktop",
+          "rank": 29,
+          "score": 0.9985,
+          "stars": 3781,
+          "category": "🛠 基础设施"
+        },
+        {
+          "fullName": "Alice-Marx/dsh-model-router",
+          "rank": 30,
+          "score": 0.9984,
+          "stars": 1037,
+          "category": null
+        },
+        {
+          "fullName": "Tencent/BrowserSkill",
+          "rank": 31,
+          "score": 0.9983,
+          "stars": 11041,
+          "category": null
+        },
+        {
+          "fullName": "AdamPlatin123/dsh-plugin-radar",
+          "rank": 32,
+          "score": 0.9982,
+          "stars": 1510,
+          "category": "🔬 研究"
+        },
+        {
+          "fullName": "NanmiCoder/dsh-agent-teams",
+          "rank": 33,
+          "score": 0.9979,
+          "stars": 3290,
+          "category": null
+        },
+        {
+          "fullName": "omdsh-dev/dsh-genui",
+          "rank": 34,
+          "score": 0.9978,
+          "stars": 1134,
+          "category": "🔌 单插件"
+        },
+        {
+          "fullName": "QingYunA/answer-me-with-html",
+          "rank": 35,
+          "score": 0.9972,
+          "stars": 6922,
+          "category": null
+        },
+        {
+          "fullName": "GanyuanRan/Aegis",
+          "rank": 36,
+          "score": 0.9962,
+          "stars": 1476,
+          "category": null
+        },
+        {
+          "fullName": "toby-bridges/api-relay-audit",
+          "rank": 37,
+          "score": 0.9961,
+          "stars": 941,
+          "category": null
+        },
+        {
+          "fullName": "sixtysevenlf/dsh-blender-plugin",
+          "rank": 38,
+          "score": 0.996,
+          "stars": 2476,
+          "category": null
+        },
+        {
+          "fullName": "ysr666/dsh-vision-router",
+          "rank": 39,
+          "score": 0.9958,
+          "stars": 1316,
+          "category": null
+        },
+        {
+          "fullName": "liustack/modlens",
+          "rank": 40,
+          "score": 0.9945,
+          "stars": 5164,
+          "category": null
+        },
+        {
+          "fullName": "WNLUO/dsh-mobile-plugin",
+          "rank": 41,
+          "score": 0.9941,
+          "stars": 884,
+          "category": null
+        },
+        {
+          "fullName": "xmanrui/dsh-im",
+          "rank": 42,
+          "score": 0.9931,
+          "stars": 4052,
+          "category": null
+        },
+        {
+          "fullName": "Q00/ouroboros",
+          "rank": 43,
+          "score": 0.993,
+          "stars": 6430,
+          "category": null
+        },
+        {
+          "fullName": "Clarklevis1995/dsh-mobile",
+          "rank": 44,
+          "score": 0.9915,
+          "stars": 885,
+          "category": "🔌 单插件"
+        },
+        {
+          "fullName": "shaobeichen/dsh-pocket",
+          "rank": 45,
+          "score": 0.9911,
+          "stars": 3309,
+          "category": null
+        },
+        {
+          "fullName": "Han-1413141/dsh-cost-meter",
+          "rank": 46,
+          "score": 0.9909,
+          "stars": 811,
+          "category": null
+        },
+        {
+          "fullName": "Nwflower/dsh-claude-style",
+          "rank": 47,
+          "score": 0.9908,
+          "stars": 826,
+          "category": null
+        },
+        {
+          "fullName": "dream-num/dsh-univer-office",
+          "rank": 48,
+          "score": 0.9902,
+          "stars": 798,
+          "category": null
+        },
+        {
+          "fullName": "OpenPetsHQ/openpets",
+          "rank": 49,
+          "score": 0.9891,
+          "stars": 1448,
+          "category": null
+        },
+        {
+          "fullName": "T-Auto/dsh-ops",
+          "rank": 50,
+          "score": 0.9884,
+          "stars": 6204,
+          "category": null
+        },
+        {
+          "fullName": "chenxiachan/thoughtdag",
+          "rank": 51,
+          "score": 0.988,
+          "stars": 839,
+          "category": null
+        },
+        {
+          "fullName": "aureth-labs/dsh-aurabot-qq",
+          "rank": 52,
+          "score": 0.9874,
+          "stars": 841,
+          "category": null
+        },
+        {
+          "fullName": "SAOS-3624/dsh-see-now",
+          "rank": 53,
+          "score": 0.9862,
+          "stars": 851,
+          "category": null
+        },
+        {
+          "fullName": "anysearch-team/anysearch-dsh",
+          "rank": 54,
+          "score": 0.9824,
+          "stars": 717,
+          "category": null
+        },
+        {
+          "fullName": "LivXue/dsh-plugin-shop",
+          "rank": 55,
+          "score": 0.9815,
+          "stars": 668,
+          "category": null
+        },
+        {
+          "fullName": "XDTrees/dsh-xdpool",
+          "rank": 56,
+          "score": 0.9813,
+          "stars": 695,
+          "category": null
+        },
+        {
+          "fullName": "Small-tailqwq/dsh-deep-whale",
+          "rank": 57,
+          "score": 0.981,
+          "stars": 3186,
+          "category": "🧰 插件集"
+        },
+        {
+          "fullName": "c1overzz/dsh-bili-scroll",
+          "rank": 58,
+          "score": 0.9809,
+          "stars": 1511,
+          "category": null
+        },
+        {
+          "fullName": "V1ki/dsh-plugin-subscriptions",
+          "rank": 59,
+          "score": 0.9802,
+          "stars": 669,
+          "category": null
+        },
+        {
+          "fullName": "kingcharleslzy-ai/dsh-purge",
+          "rank": 60,
+          "score": 0.9799,
+          "stars": 17031,
+          "category": null
+        },
+        {
+          "fullName": "chenkezhen480/dsh-world",
+          "rank": 61,
+          "score": 0.9799,
+          "stars": 633,
+          "category": null
+        },
+        {
+          "fullName": "SAOS-3624/dsh-video-storyboard",
+          "rank": 62,
+          "score": 0.9798,
+          "stars": 642,
+          "category": null
+        },
+        {
+          "fullName": "op7418/dsh-guizang-design",
+          "rank": 63,
+          "score": 0.9792,
+          "stars": 1246,
+          "category": null
+        },
+        {
+          "fullName": "MichengAI/dsh-skills-manager",
+          "rank": 64,
+          "score": 0.9792,
+          "stars": 664,
+          "category": "🔌 单插件"
+        },
+        {
+          "fullName": "gitroomhq/postiz-agent",
+          "rank": 65,
+          "score": 0.9786,
+          "stars": 614,
+          "category": null
+        },
+        {
+          "fullName": "liangmianya/dsh-synapse",
+          "rank": 66,
+          "score": 0.9783,
+          "stars": 1231,
+          "category": null
+        },
+        {
+          "fullName": "ADWMC/helm-d",
+          "rank": 67,
+          "score": 0.9773,
+          "stars": 1800,
+          "category": null
+        },
+        {
+          "fullName": "yyh-001/dsh-meme",
+          "rank": 68,
+          "score": 0.9772,
+          "stars": 618,
+          "category": "🔌 单插件"
+        },
+        {
+          "fullName": "lijiaqi-AI-Product-Manager/dsh-agent-compare",
+          "rank": 69,
+          "score": 0.9763,
+          "stars": 581,
+          "category": null
+        },
+        {
+          "fullName": "Anionex/dsh-vision-toolkit",
+          "rank": 70,
+          "score": 0.9757,
+          "stars": 959,
+          "category": "🔌 单插件"
+        },
+        {
+          "fullName": "LiPu-jpg/Openwrite",
+          "rank": 71,
+          "score": 0.9756,
+          "stars": 1097,
+          "category": null
+        },
+        {
+          "fullName": "Ikalus1988/MisakaNet",
+          "rank": 72,
+          "score": 0.9756,
+          "stars": 570,
+          "category": null
+        },
+        {
+          "fullName": "Roland0511/dsh-marktext",
+          "rank": 73,
+          "score": 0.9744,
+          "stars": 628,
+          "category": null
+        },
+        {
+          "fullName": "Jestions-dev/dsh-download-server",
+          "rank": 74,
+          "score": 0.9732,
+          "stars": 540,
+          "category": null
+        },
+        {
+          "fullName": "zhuyansen/new-term-radar",
+          "rank": 75,
+          "score": 0.9723,
+          "stars": 2279,
+          "category": null
+        },
+        {
+          "fullName": "liustack/modsearch",
+          "rank": 76,
+          "score": 0.9712,
+          "stars": 1093,
+          "category": null
+        },
+        {
+          "fullName": "text2future/flowix",
+          "rank": 77,
+          "score": 0.971,
+          "stars": 530,
+          "category": null
+        },
+        {
+          "fullName": "EthanYoQ/Invoice-Downloader",
+          "rank": 78,
+          "score": 0.9705,
+          "stars": 570,
+          "category": null
+        },
+        {
+          "fullName": "Mars-Sea/dsh-commandcode-provider",
+          "rank": 79,
+          "score": 0.9701,
+          "stars": 504,
+          "category": null
+        },
+        {
+          "fullName": "Yuuyuko-uu/dsh-fish-memory",
+          "rank": 80,
+          "score": 0.9699,
+          "stars": 564,
+          "category": null
+        },
+        {
+          "fullName": "xqpsec/dsh-jailbreak",
+          "rank": 81,
+          "score": 0.9699,
+          "stars": 501,
+          "category": null
+        },
+        {
+          "fullName": "WSL043/dsh-codex-subscription",
+          "rank": 82,
+          "score": 0.9683,
+          "stars": 587,
+          "category": null
+        },
+        {
+          "fullName": "vibeinging/dsh-desktop",
+          "rank": 83,
+          "score": 0.9682,
+          "stars": 502,
+          "category": "🛠 基础设施"
+        },
+        {
+          "fullName": "FeatherHunter/dsh-mattpocock-skills-deck",
+          "rank": 84,
+          "score": 0.9661,
+          "stars": 468,
+          "category": null
+        },
+        {
+          "fullName": "zhuzhaoyun/Molio",
+          "rank": 85,
+          "score": 0.966,
+          "stars": 458,
+          "category": null
+        },
+        {
+          "fullName": "Windsander/Mebular",
+          "rank": 86,
+          "score": 0.9658,
+          "stars": 457,
+          "category": null
+        },
+        {
+          "fullName": "meka-im/google-trends-for-agent",
+          "rank": 87,
+          "score": 0.9653,
+          "stars": 497,
+          "category": null
+        },
+        {
+          "fullName": "omdsh-dev/dsh-browser",
+          "rank": 88,
+          "score": 0.9651,
+          "stars": 1212,
+          "category": "🛠 基础设施"
+        },
+        {
+          "fullName": "tianacloud/dsh-tiana",
+          "rank": 89,
+          "score": 0.9636,
+          "stars": 508,
+          "category": null
+        },
+        {
+          "fullName": "xiajiajun516/dsh-config-manager",
+          "rank": 90,
+          "score": 0.9629,
+          "stars": 434,
+          "category": null
+        },
+        {
+          "fullName": "AIpRoBuilder/FlowX",
+          "rank": 91,
+          "score": 0.9604,
+          "stars": 438,
+          "category": null
+        },
+        {
+          "fullName": "1692775560/dsh-Mimir-Academic-research",
+          "rank": 92,
+          "score": 0.9599,
+          "stars": 581,
+          "category": null
+        },
+        {
+          "fullName": "flymysql/dsh-remote",
+          "rank": 93,
+          "score": 0.9596,
+          "stars": 420,
+          "category": "未分类"
+        },
+        {
+          "fullName": "sandbaseai/sandbase-harness",
+          "rank": 94,
+          "score": 0.9589,
+          "stars": 643,
+          "category": null
+        },
+        {
+          "fullName": "woniuniuniu/dsh-media-desk",
+          "rank": 95,
+          "score": 0.9586,
+          "stars": 1909,
+          "category": null
+        },
+        {
+          "fullName": "theBigGavin/marketingdashboard",
+          "rank": 96,
+          "score": 0.9571,
+          "stars": 685,
+          "category": null
+        },
+        {
+          "fullName": "Aisland-SJL/dsh-worktable",
+          "rank": 97,
+          "score": 0.957,
+          "stars": 919,
+          "category": null
+        },
+        {
+          "fullName": "MichengAI/dsh-archive-manager",
+          "rank": 98,
+          "score": 0.9566,
+          "stars": 433,
+          "category": null
+        },
+        {
+          "fullName": "webkubor/dsh-bloom-theme",
+          "rank": 99,
+          "score": 0.9538,
+          "stars": 362,
+          "category": null
+        },
+        {
+          "fullName": "dingminhua/dsh-connect-trae",
+          "rank": 100,
+          "score": 0.9506,
+          "stars": 329,
           "category": null
         }
       ]
