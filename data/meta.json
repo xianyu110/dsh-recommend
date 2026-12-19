@@ -6,16 +6,16 @@
     "quality": 0.2,
     "ecosystem": 0.15
   },
-  "generatedAt": "2026-12-19T00:05:56.823Z",
-  "rawFetchedAt": "2026-12-18T23:58:14.214Z",
+  "generatedAt": "2026-12-19T05:41:01.136Z",
+  "rawFetchedAt": "2026-12-19T05:33:20.553Z",
   "counts": {
-    "topicRepos": 8429,
-    "excluded": 427,
-    "ranked": 8002
+    "topicRepos": 8561,
+    "excluded": 438,
+    "ranked": 8123
   },
   "signals": {
     "hubCatalog": {
-      "fetchedAt": "2026-12-18T23:58:11.911Z",
+      "fetchedAt": "2026-12-19T05:33:18.043Z",
       "entries": 271,
       "categories": 9,
       "error": null
@@ -24,19 +24,19 @@
       "hitRepos": 16297
     },
     "deepScan": {
-      "at": "2026-12-19T00:05:56.672Z",
+      "at": "2026-12-19T05:41:00.940Z",
       "top": 200,
       "scanned": 200,
-      "verified": 169,
-      "unverified": 31,
+      "verified": 170,
+      "unverified": 30,
       "error": 0
     },
     "scanCounts": {
       "scanned": 0,
-      "verified": 169,
-      "unverified": 31,
+      "verified": 170,
+      "unverified": 30,
       "error": 0,
-      "skipped": 8229
+      "skipped": 8361
     }
   },
   "formula": {
